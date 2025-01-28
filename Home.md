@@ -21,4 +21,4 @@ Adriana revisa a Aitor
 ESTUDIO DE LAS HERRAMIENTAS:
 Wikidata-> Ana y Andrea
 LLM-> Aitor y Adriana
-Reaz -> Javier y Claudia
+React -> Javier y Claudia
