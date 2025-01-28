@@ -21,6 +21,6 @@ PULL REQUEST:
 - Adriana revisa a Aitor
 
 ESTUDIO DE LAS HERRAMIENTAS:
-- Wikidata  Ana y Andrea
-- LLM-> Aitor y Adriana
-- React -> Javier y Claudia
+- Wikidata ➡️ Ana y Andrea
+- LLM ➡️ Aitor y Adriana
+- React ➡️ Javier y Claudia
