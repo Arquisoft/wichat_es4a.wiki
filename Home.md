@@ -1,5 +1,5 @@
 **FECHA**
-28/01/2025\n
+28/01/2025
 
 **LISTA DE PARTICIPANTES**
 Andrea Acero Suárez
