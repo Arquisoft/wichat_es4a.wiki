@@ -10,9 +10,28 @@
 - Claudia Nistal Martínez
 - Javier Sanabria Miranda
 
+**REVISIÓN TAREAS ACTA 1**
+
+- Ana y Andrea (Wikidata) ✅
+- Aitor y Adriana (LLM) ✅
+- Javier y Claudia (React) ✅
+
+
 **ACUERDOS**
 
 JavaScript para la aplicación y Python para manejar el LLM
+
+**DISTRIBUCIÓN DEL DESARROLLO**
+
+***Frontend***
+- Javier
+- Claudia
+- Adriana
+
+***Backend***
+- Aitor
+- Ana
+- Andrea
 
 **TAREAS**
 - Acordar casos de uso
