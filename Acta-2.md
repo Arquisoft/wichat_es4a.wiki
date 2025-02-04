@@ -11,6 +11,7 @@
 - Javier Sanabria Miranda
 
 **ACUERDOS**
+
 JavaScript para la aplicación y Python para manejar el LLM
 
 **TAREAS**
