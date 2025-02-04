@@ -1,5 +1,5 @@
 **FECHA**
-28/01/2025
+04/02/2025
 
 **LISTA DE PARTICIPANTES**
 
@@ -10,4 +10,9 @@
 - Claudia Nistal Martínez
 - Javier Sanabria Miranda
 
+**ACUERDOS**
+JavaScript para la aplicación y Python para manejar el LLM
 
+**TAREAS**
+Acordar casos de uso
+Empezar con la documentación: Introducción y Objetivos, Descripción y Restricción de la arquitectura, Alcance y Contexto del sistema
