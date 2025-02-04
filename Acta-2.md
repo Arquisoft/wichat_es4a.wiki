@@ -14,5 +14,5 @@
 JavaScript para la aplicación y Python para manejar el LLM
 
 **TAREAS**
-* Acordar casos de uso
-* Empezar con la documentación: Introducción y Objetivos, Descripción y Restricción de la arquitectura, Alcance y Contexto del sistema
+- Acordar casos de uso
+- Empezar con la documentación: Introducción y Objetivos, Descripción y Restricción de la arquitectura, Alcance y Contexto del sistema
