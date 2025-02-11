@@ -15,4 +15,5 @@ FECHA 11/02/2025
 * Realizaremos la documentación en español.
 * Hemos acordado comenzar el proyecto de 0 en vez de coger uno ya hecho del año pasado.
 * Realizamos un tablero(Kanban board) de cara a llegar a un acuerdo sobre las funcionalidades empleando historias de usuario.
+* En relación con el punto anterior hemos creado una nueva etiqueta llamada "historia de usuario" para emplearla en los issues
 
