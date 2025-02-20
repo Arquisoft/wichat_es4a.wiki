@@ -1,0 +1,5 @@
+# 🤝🏼[Informe Reunión General 12-2-25.pdf](https://github.com/user-attachments/files/18894439/Informe.Reunion.General.12-2-25.pdf)
+
+# 🤝🏼[Informe Reunión Front 19-2-25.pdf](https://github.com/user-attachments/files/18894409/Informe.Reunion.Front.19-2-25.pdf)
+
+# 🤝🏼[Informe Reunión Back 20-2-25.pdf](https://github.com/user-attachments/files/18894411/Informe.Reunion.Back.20-2-25.pdf)
