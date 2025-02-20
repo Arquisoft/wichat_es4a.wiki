@@ -1,1 +1,0 @@
-Se subirán los PDF's correspondientes a las reuniones que se vayan haciendo a lo largo del desarrollo de la práctica.
