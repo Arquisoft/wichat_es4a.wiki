@@ -11,3 +11,5 @@ FECHA 25/02/2025
 
 ## TAREAS
 
+Juntar ventanas del front: Adriana, Claudia y Javier
+Hacer interfaces intermedias de comunicación de front y back: Todos
