@@ -10,3 +10,6 @@ FECHA 11/03/2025
 * Javier Sanabria Miranda
 
 ## TAREAS
+
+* Hacer que la partida se configure con los topics en el backend: Andrea, Ana
+* Hacer tests: todos
