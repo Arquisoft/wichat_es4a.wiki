@@ -10,3 +10,7 @@ FECHA 18/03/2025
 * Javier Sanabria Miranda
 
 ## TAREAS
+
+* Corregir estructura y comunicación de microservicios del backend
+* Hacer persistentes los datos en base de datos
+* Hacer que los topics se configuren en el back con los input del front
