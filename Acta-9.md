@@ -17,3 +17,5 @@ Nos hemos repartido los puntos de la documentación de la siguiente manera:
 * Adriana ➜ 6 y 10
 * Ana ➜ 8
 * Aitor ➜ 4 y 5
+* Todos: Juntar partes para completar prototipo
+* Todos: Desplegar proyecto en la nube
