@@ -5,3 +5,5 @@
 # 🤝🏼[Informe Reunión Back 20-2-25.pdf](https://github.com/user-attachments/files/18894411/Informe.Reunion.Back.20-2-25.pdf)
 
 # 🤝🏼[Informe Reunión Front y Back 22-03-25.pdf](https://github.com/user-attachments/files/19404611/Informe.Reunion.Front.y.Back.22-03-25.pdf)
+
+# 🤝🏼[Informe Reunión Front y Back 29-03-2025.pdf](https://github.com/user-attachments/files/19517239/Informe.Front.y.Back.29.03.2025.pdf)
