@@ -11,7 +11,7 @@ FECHA 08/04/2025
 
 ## TAREAS
 
-* Claudia ➜ Controlar el acceso al UserProfile si el usuario no está autenticado
-* Javier ➜ Tests del componente del juego + Borrar cuenta de usuario
-* Adriana ➜ Implementar nuevo modo de juego
-* 
+* Claudia ➜ Controlar el acceso al UserProfile si el usuario no está autenticado + tests e2e: Login y AddUser
+* Javier ➜ Tests del componente del juego + Borrar cuenta de usuario + tests e2e: Juego
+* Adriana ➜ Implementar nuevo modo de juego + tests e2e: cambio de contraseña y ver historial
+* Ana, Andrea y Aitor ➜ tests de carga
