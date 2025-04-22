@@ -1,0 +1,16 @@
+FECHA 22/04/2025
+
+## LISTA DE PARTICIPANTES
+
+* Andrea Acero Suárez
+* Ana Díez Díaz
+* Aitor Gómez Ogueta
+* Adriana Herrero González
+* Claudia Nistal Martínez
+* Javier Sanabria Miranda
+
+## TAREAS
+
+* Claudia, Javier ➜ Desarrollo de la API
+* Adriana ➜ Tests e2e inicio de sesión y cambio de contraseña + acabar nuevo modo de juego (modo caos)
+* Ana, Andrea y Aitor ➜ Tests de Carga
